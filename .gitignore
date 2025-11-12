@@ -1,0 +1,25 @@
+# File data lớn
+data/creditcard.csv
+
+# Model files
+models/*.pkl
+models/*.h5
+models/*.joblib
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
